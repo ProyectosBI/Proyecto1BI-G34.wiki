@@ -2,7 +2,7 @@
 
 [Documento analítica de textos y resultados](https://github.com/ProyectosBI/Proyecto1BI-G34/blob/main/Etapa2/Documentos/InformeP1BI-G34.pdf)
 
-[Documento automatización y uso de modelos]()
+[Documento automatización y uso de modelos](https://github.com/ProyectosBI/Proyecto1BI-G34/blob/main/Etapa2/Documentos/InformeP1BI-G34Etapa2.pdf)
 
 [Mapa de actores](https://github.com/ProyectosBI/Proyecto1BI-G34/blob/main/Etapa2/Documentos/Mapa%20de%20actores.pdf)
 
