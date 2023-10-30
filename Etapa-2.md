@@ -6,7 +6,7 @@
 
 [Mapa de actores](https://github.com/ProyectosBI/Proyecto1BI-G34/blob/main/Etapa2/Documentos/Mapa%20de%20actores.pdf)
 
-[Distribución Trabajo en equipo](https://github.com/ProyectosBI/Proyecto1BI-G34/blob/main/Etapa1/Documentos/Distribuci%C3%B3n%20Trabajo%20en%20equipo.pdf)
+[Distribución Trabajo en equipo](https://github.com/ProyectosBI/Proyecto1BI-G34/blob/main/Etapa2/Documentos/Distribuci%C3%B3n%20Trabajo%20en%20equipo.pdf)
 
 [Recomendaciones grupo estadística](https://github.com/ProyectosBI/Proyecto1BI-G34/blob/main/Etapa2/Documentos/Recomendaciones%20grupo%20estad%C3%ADstica.pdf)
 
