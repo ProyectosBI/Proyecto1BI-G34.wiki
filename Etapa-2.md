@@ -10,4 +10,4 @@
 
 [Recomendaciones grupo estadística](https://github.com/ProyectosBI/Proyecto1BI-G34/blob/main/Etapa2/Documentos/Recomendaciones%20grupo%20estad%C3%ADstica.pdf)
 
-[Video](https://uniandes.padlet.org/mavillam/exposici-n-proyecto-anal-tica-de-texto-de-bi-202320-6s23hgnj5y5tb29h/wish/2747752169)
+[Video](https://uniandes.padlet.org/mavillam/exposici-n-proyecto-anal-tica-de-texto-de-bi-202320-6s23hgnj5y5tb29h/wish/2768103923)
